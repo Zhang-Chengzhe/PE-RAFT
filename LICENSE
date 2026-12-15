@@ -1,0 +1,14 @@
+Licensing status of PE-RAFT
+
+The repository owner's original code, modifications, documentation, and model
+weights have not been assigned an additional license. Public availability alone
+does not grant permission to modify, redistribute, or commercially use those
+original contributions. All rights in those contributions are reserved pending
+a license decision by the owner.
+
+Third-party components retain their original licenses. In particular, the
+RAFT-Stereo-derived components are covered by the MIT license reproduced in
+third_party/RAFT-Stereo-LICENSE. This notice does not replace or restrict that
+upstream license.
+
+See THIRD_PARTY_NOTICES.md for component attribution.

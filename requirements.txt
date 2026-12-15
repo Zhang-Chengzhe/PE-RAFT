@@ -1,0 +1,10 @@
+# Install a CUDA-enabled PyTorch separately; see README.md.
+# These are the direct dependencies recorded in the reference environment.
+numpy==1.21.5
+nibabel==4.0.2
+scipy==1.7.3
+tqdm==4.64.1
+opt-einsum==3.3.0
+setuptools==65.6.3
+wheel==0.38.4
+ninja==1.11.1.1

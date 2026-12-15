@@ -1,0 +1,16 @@
+# Portable direct-dependency record from the original reference environment.
+# Reference interpreter: Python 3.7.6, Linux x86_64.
+# Reference PyTorch wheel: 1.11.0+cu113 (CUDA runtime 11.3).
+# Runtime versions were inspected locally; the release GPU forward pass was
+# not rerun because the packaging session has no working NVIDIA driver.
+# Build nvcc must be supplied separately via a compatible CUDA Toolkit.
+# ninja is an installation helper in requirements.txt, not part of this record.
+--extra-index-url https://download.pytorch.org/whl/cu113
+torch==1.11.0+cu113
+numpy==1.21.5
+nibabel==4.0.2
+scipy==1.7.3
+tqdm==4.64.1
+opt-einsum==3.3.0
+setuptools==65.6.3
+wheel==0.38.4

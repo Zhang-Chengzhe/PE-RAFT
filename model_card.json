@@ -1,0 +1,42 @@
+{
+  "name": "PE-RAFT T1brain",
+  "repository": "Zhang-Chengzhe/PE-RAFT",
+  "release_tag": "v1.0.0",
+  "weights": {
+    "filename": "pe_raft_t1brain.pth",
+    "sha256": "f54b1ecb99e9d17579ee36caa6031b805013c6aaee26268ce3552246366ea739",
+    "size_bytes": 48885149,
+    "format": "PyTorch dictionary containing a model state_dict",
+    "training_step": 45000,
+    "selection_metric": "validation MI (maximum)",
+    "recorded_best_metric": 0.5552250584639601,
+    "license": "Not specified for original contributions or model weights"
+  },
+  "model_config": {
+    "hidden_dim": 128,
+    "corr_levels": 4,
+    "corr_radius": 4,
+    "n_downsample": 2,
+    "n_gru_layers": 3,
+    "context_norm": "batch",
+    "slow_fast_gru": false,
+    "max_disp_model": 18.0
+  },
+  "inference_config": {
+    "target_shape": [128, 128, 80],
+    "slice_offsets": [-1, 0, 1],
+    "iters": 12,
+    "batch_size": 1,
+    "t1_name": "T1_brain.nii.gz",
+    "sample_direction": 1.0,
+    "apply_jacobian": true
+  },
+  "outputs": {
+    "pred_vdm.nii.gz": "Scalar phase-encoding displacement in voxel units; PE sign removed by the model",
+    "pred_b0_corrected.nii.gz": "Resampled b0 with clamped Jacobian intensity modulation"
+  },
+  "validation_status": {
+    "release_gpu_inference": "Not rerun in the packaging environment because the NVIDIA driver is unavailable",
+    "fieldmap_eddy_integration": "Not validated; a reported downstream discrepancy remains unresolved"
+  }
+}

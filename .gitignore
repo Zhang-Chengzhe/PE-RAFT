@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+build/
+dist/
+*.egg-info/
+.venv/
+.env
+.env.*
+/.tools/
+
+# Checkpoints and images are distributed separately from source control.
+weights/
+checkpoints*/
+inputs/
+outputs/
+inference_outputs*/
+runs/
+*.pth
+*.pt
+*.ckpt
+*.nii
+*.nii.gz
+*.mif
+*.dcm
+
+# Copied stereo/training utilities are not used by this inference package.
+/core/raft_stereo.py
+/core/stereo_datasets.py
+/core/util/frame_utils.py
+/core/util/augmentor.py
