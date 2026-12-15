@@ -88,22 +88,7 @@ python inference.py \
   --gpu 0 \
   --batch_size 1 \
   --num_workers 0 \
-  --strict_load
 ```
-
-The public script defaults now match the released checkpoint:
-
-| Setting | Value |
-| --- | --- |
-| T1 filename | `T1_brain.nii.gz` |
-| Model displacement parameter | `--max_disp_model 18` |
-| Iterations | `--iters 12` |
-| Working shape | `--target_shape 128 128 80` |
-| Slice offsets | `-1 0 1` |
-| Sampling direction | `+1` |
-| Jacobian intensity modulation | enabled |
-
-`--max_disp_model` can be omitted because its public default is 18. This parameter affects the output calculation; using 24 with these weights changes predictions. Architecture settings must also match `model_card.json`. Keep batch size 1 unless every item in a batch has the same PE axis. `--mixed_precision` is optional and can cause small numerical differences.
 
 ## Outputs and limitations
 
